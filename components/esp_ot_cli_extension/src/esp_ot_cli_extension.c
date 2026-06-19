@@ -60,5 +60,5 @@ void esp_cli_custom_command_init()
 #endif
     esp_ot_heap_diag_init();
     otInstance *instance = esp_openthread_get_instance();
-    otCliSetUserCommands(kCommands, (sizeof(kCommands) / sizeof(kCommands[0])), instance);
+    (void)otCliSetUserCommands(kCommands, (sizeof(kCommands) / sizeof(kCommands[0])), instance);
 }
